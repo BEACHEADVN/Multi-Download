@@ -1,16 +1,13 @@
-Release: r23
+Release: r24
 6.12.23-android16-2025-06-BakaSU-AnyKernel3.zip
-Dung lượng: 20.27 MB
-Cập nhật: 18/11/2026 07:57
+Dung lượng: 19.68 MB
+Cập nhật: 01/01/2027 15:32
 6.12.23-android16-2025-06-KernelSU-AnyKernel3.zip
-Dung lượng: 20.25 MB
-Cập nhật: 18/11/2026 07:57
+Dung lượng: 19.67 MB
+Cập nhật: 01/01/2027 15:32
 6.12.23-android16-2025-06-KernelSU-Next-AnyKernel3.zip
-Dung lượng: 20.27 MB
-Cập nhật: 18/11/2026 07:57
-KernelSU_Next_v3.4.2-198-g7ccf6147_33553-release.apk
-Dung lượng: 15.88 MB
-Cập nhật: 18/11/2026 07:57
-NoMount-Metamodule.zip
-Dung lượng: 254.04 KB
-Cập nhật: 18/11/2026 07:57
+Dung lượng: 19.69 MB
+Cập nhật: 01/01/2027 15:32
+KernelSU_Next_v3.4.2-452-gfa23539e_33807-release.apk
+Dung lượng: 17.53 MB
+Cập nhật: 01/01/2027 15:32
